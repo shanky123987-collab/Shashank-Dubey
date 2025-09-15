@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom LinkedIn Banner Generator</title>
+    <link rel="stylesheet" href="index.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "@google/genai": "https://esm.sh/@google/genai@1.0.0"
+        }
+      }
+    </script>
+</head>
+<body>
+    <h1>Create Your Custom LinkedIn Banner</h1>
+    <p>Paste your resume summary or list your key skills to generate a banner that represents you.</p>
+
+    <form id="prompt-form">
+      <textarea id="prompt-input" placeholder="e.g., Senior Frontend Engineer, React, TypeScript, UI/UX Design, Gemini API..." required rows="5"></textarea>
+      <button id="generate-button" type="submit">Generate Banner</button>
+    </form>
+    
+    <div id="image-gallery"></div>
+    <script src="env.js"></script>
+    <script type="module" src="index.tsx"></script>
+</body>
+</html>
